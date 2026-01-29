@@ -1,40 +1,41 @@
-import type { Metadata } from "next";
+"use client";
 
-import { ThemeSelector } from "@/components/theme-selector";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Checkbox } from "@/components/ui/checkbox";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
 import {
+  Badge,
+  Button,
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  Input,
+  Label,
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
-
-export const metadata: Metadata = {
-  title: "Themes",
-  description:
-    "Modern, professional themes to customize your designs. Choose from carefully crafted color palettes that work beautifully in light and dark modes.",
-};
+} from "@santakrishnan/bolt-design";
+import Link from "next/link";
+import { ThemeSwitcher } from "@/components/theme-switcher";
 
 export default function ThemesPage() {
   return (
     <>
       <div className="flex flex-col gap-5 p-4 py-10">
-        <h1 className="font-bold text-3xl md:text-4xl">
-          Add colors. Make it yours.
-        </h1>
+        <div className="flex items-center justify-between">
+          <h1 className="font-bold text-3xl md:text-4xl">Component Showcase</h1>
+          <Link href="/">
+            <Button size="sm" variant="ghost">
+              Back to Home
+            </Button>
+          </Link>
+        </div>
         <p className="max-w-2xl text-muted-foreground text-sm md:text-base">
-          Hand-picked themes that you can copy and paste into your apps. Switch
-          between themes to see the color changes in action.
+          Explore Bolt Design components with different themes. All components
+          support light and dark modes with customizable color palettes.
         </p>
+        <ThemeSwitcher />
       </div>
-
-      <ThemeSelector />
 
       <div className="p-5">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -86,10 +87,6 @@ export default function ThemesPage() {
                     <SelectItem value="system">System</SelectItem>
                   </SelectContent>
                 </Select>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Checkbox id="terms" />
-                <Label htmlFor="terms">Accept terms and conditions</Label>
               </div>
             </CardContent>
           </Card>

@@ -1,121 +1,83 @@
-# Bolt Design
+# Bolt Design Demo
 
-A modern component library built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and shadcn/ui. Sleek, accessible, and ready to use.
+A modern demonstration application showcasing the Bolt Design System components built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4.
 
-[![GitHub](https://img.shields.io/github/stars/santakrishnan/bolt-design-system?style=social)](https://github.com/santakrishnan/bolt-design-system)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+## Features
 
-![Bolt Design UI Components](./public/assets/bolt-design-readme-showcase.png)
+- 🎨 **4 Design Themes** - Default, Modern, Professional, and Minimal
+- 🌓 **Dark Mode Support** - All themes work seamlessly in light and dark modes
+- 🎯 **Live Theme Switching** - See color and typography changes in real-time
+- 📦 **Published Package** - Uses `@santakrishnan/bolt-design` v1.0.3
+- ⚡ **Modern Stack** - Next.js 16 App Router, React 19, TypeScript strict mode
 
-## 🚀 Quick Start
-
-Visit the live demo: [https://santakrishnan.github.io/bolt-design-system](https://santakrishnan.github.io/bolt-design-system)
-
-## 📦 Installation
-
-Add components to your project using the shadcn CLI:
+## Quick Start
 
 ```bash
-pnpm dlx shadcn@latest add design-ui/button
-```
-
-## 🎨 Features
-
-- **Modern Stack** - Built with Next.js 16, React 19, TypeScript, and Tailwind CSS v4
-- **Accessible** - All components follow accessibility best practices with proper ARIA attributes
-- **Customizable** - Theme system with multiple variants, dark mode support, and design tokens
-- **Type-Safe** - Full TypeScript support with strict mode enabled
-- **Open Source** - Free to use and modify under MIT license
-
-## 🛠️ Development
-
-### Prerequisites
-
-- Node.js 20+
-- pnpm 9+
-
-### Setup
-
-```bash
-# Clone the repository
-git clone https://github.com/santakrishnan/bolt-design-system.git
-cd bolt-design-system
-
 # Install dependencies
 pnpm install
 
-# Start development server
+# Run development server
 pnpm dev
 ```
 
-Visit `http://localhost:3000` to see the components in action.
+Visit http://localhost:3000
 
-### Commands
+## What's Inside
 
-```bash
-pnpm dev          # Start development server
-pnpm build        # Build for production
-pnpm start        # Start production server
-pnpm check        # Run linting checks
-pnpm fix          # Auto-fix linting issues
-```
+This demo uses the published Bolt Design packages:
 
-## 📚 Documentation
+- `@santakrishnan/bolt-design@1.0.3` - Component library with root exports
+- `@santakrishnan/bolt-design-tokens@1.1.0` - Design tokens and themes
 
-Full documentation is available at [/docs](https://santakrishnan.github.io/bolt-design-system/docs)
+## Demo Pages
 
-### Usage Example
+- `/` - Home page with feature overview
+- `/login` - Login form with theme switcher
+- `/dashboard` - Dashboard layout with stats and data
+- `/themes` - Component showcase with theme switcher
 
-```typescript
-import { Button } from "@/components/ui/button";
+## Usage
 
-export default function App() {
+Import components directly from the package:
+
+```tsx
+import { Button, Card, LoginForm } from "@santakrishnan/bolt-design";
+
+export default function MyPage() {
   return (
-    <Button variant="default" size="lg">
-      Click me
-    </Button>
+    <Card>
+      <Button>Click me</Button>
+    </Card>
   );
 }
 ```
 
-## 🎨 Design Tokens
+## Theme Switching
 
-This project uses a separate design tokens package for consistent styling:
+Themes are applied via CSS classes on the HTML element:
 
-- **Package:** [@santakrishnan/bolt-design-tokens](https://github.com/santakrishnan/bolt-design-token)
-- **Version:** 1.1.0
-- **Registry:** GitHub Packages
+- `theme-default` - Standard neutral theme
+- `theme-modern` - Purple/blue modern theme
+- `theme-professional` - Deep blue professional theme
+- `theme-minimal` - Clean minimal theme
 
-## 🤝 Contributing
+## Tech Stack
 
-Contributions are welcome! Please read the [contributing guide](./contributing.md) for details.
+- **Framework**: Next.js 16 (App Router)
+- **UI Library**: React 19
+- **Language**: TypeScript (strict mode)
+- **Styling**: Tailwind CSS v4
+- **Components**: shadcn/ui + Radix UI
+- **Fonts**: Geist Sans & Geist Mono
+- **Package Manager**: pnpm
 
-### Commit Convention
+## Links
 
-We follow conventional commits:
+- [Design System Repo](https://github.com/santakrishnan/bolt-design-system)
+- [Design Tokens Repo](https://github.com/santakrishnan/bolt-design-token)
+- [Demo Repo](https://github.com/santakrishnan/bolt-demo)
+- [npm Package](https://www.npmjs.com/package/@santakrishnan/bolt-design)
 
-```bash
-feat: add new component
-fix: correct button styling
-docs: update installation guide
-```
+## License
 
-## 📄 License
-
-MIT License - see [LICENSE](LICENSE) for details
-
-## 🔗 Links
-
-- **Repository:** [github.com/santakrishnan/bolt-design-system](https://github.com/santakrishnan/bolt-design-system)
-- **Live Demo:** [santakrishnan.github.io/bolt-design-system](https://santakrishnan.github.io/bolt-design-system)
-- **Design Tokens:** [github.com/santakrishnan/bolt-design-token](https://github.com/santakrishnan/bolt-design-token)
-
-## 👤 Author
-
-**Santakrishnan**
-
-- GitHub: [@santakrishnan](https://github.com/santakrishnan)
-
----
-
-Built with ❤️ using Next.js, React, TypeScript, and Tailwind CSS
+MIT

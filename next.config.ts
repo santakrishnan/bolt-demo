@@ -1,13 +1,8 @@
-import { createMDX } from "fumadocs-mdx/next";
 import type { NextConfig } from "next";
 
-const withMDX = createMDX();
-
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  outputFileTracingIncludes: {
-    "/docs/**/*": ["./content/docs/**/*"],
-  },
+  reactStrictMode: true,
+  transpilePackages: ["@santakrishnan/bolt-design"],
 };
 
-export default withMDX(nextConfig);
+export default nextConfig;
