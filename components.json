@@ -19,6 +19,6 @@
     "hooks": "@/hooks"
   },
   "registries": {
-    "@bolt": "http://localhost:3001/r/{name}.json"
+    "@bolt": "https://bolt-design-system-4526d9ot5.vercel.app/r/{name}.json"
   }
 }

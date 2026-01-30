@@ -16,13 +16,13 @@ export default function Home() {
       {/* Hero Banner from Local Registry */}
       <HeroBanner
         backgroundImage="/placeholder.svg"
-        description="A modern component library built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and shadcn/ui. Sleek, accessible, and ready to use."
+        description="Demo application showcasing Bolt Design System integration with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and shadcn/ui. Explore components via npm package and registry installation."
         primaryAction={{
           label: "View Login Demo",
           href: "/login",
         }}
         secondaryAction={{
-          label: "View Dashboard Demo",
+          label: "View Dashboard",
           href: "/dashboard",
         }}
         title="Bolt Design Demo"
@@ -66,7 +66,7 @@ export default function Home() {
       </div>
 
       {/* Demo Pages */}
-      <div className="mt-10 grid gap-6 md:grid-cols-2">
+      <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <Card>
           <CardHeader>
             <CardTitle>Login Form</CardTitle>
@@ -93,6 +93,22 @@ export default function Home() {
               and statistics cards.
             </p>
             <Link href="/dashboard">
+              <Button className="w-full" variant="outline">
+                View Demo
+              </Button>
+            </Link>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardHeader>
+            <CardTitle>Vehicle Selector</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
+            <p className="text-muted-foreground text-sm">
+              Interactive vehicle type selector installed from the Bolt Design
+              registry.
+            </p>
+            <Link href="/vehicle-demo">
               <Button className="w-full" variant="outline">
                 View Demo
               </Button>
